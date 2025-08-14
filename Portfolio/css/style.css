@@ -1,0 +1,9 @@
+html {
+  scroll-behavior: smooth;
+}
+#home {
+  background: url('../images/bg.jpg') center/cover no-repeat;
+}
+#skills span {
+  margin: 5px;
+}
